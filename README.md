@@ -239,4 +239,4 @@ This repository is intended for educational purposes. See the repository's licen
 
 Learn the technology. Practice the investigation. Think like a defender.
 
-If this repository helps you with your Security Operations Analyst journey, consider giving it a ⭐.
+
